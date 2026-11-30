@@ -1,0 +1,10 @@
+services:
+  fraud-api:
+    build: .
+    container_name: credit-card-fraud-api
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./artifacts:/app/artifacts
+      - ./data:/app/data:ro
+    restart: unless-stopped
